@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airbnb | Vacation Rentals, Cabins, Beach Houses & More</title>
+    
+    <link rel="stylesheet" href="Project2.css">
+</head>
+<body>
+
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <i class="fa-brands fa-airbnb"></i>
+                <span>airbnb</span>
+            </div>
+            
+            <div class="search-bar">
+                <button class="search-btn border-right">Anywhere</button>
+                <button class="search-btn border-right">Any week</button>
+                <button class="search-btn gray-text">Add guests</button>
+                <div class="search-icon-wrapper">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+
+            <div class="user-menu">
+                <a href="#" class="host-link">Airbnb your home</a>
+                <button class="globe-btn"><i class="fa-solid fa-globe"></i></button>
+                <button class="profile-dropdown-btn">
+                    <i class="fa-solid fa-bars"></i>
+                    <div class="avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="categories-container">
+        <div class="categories-list">
+            <div class="category-item active">
+                <i class="fa-solid fa-umbrella-beach"></i>
+                <span>Beachfront</span>
+            </div>
+            <div class="category-item">
+                <i class="fa-solid fa-campground"></i>
+                <span>Cabins</span>
+            </div>
+            <div class="category-item">
+                <i class="fa-solid fa-fire"></i>
+                <span>Trending</span>
+            </div>
+            <div class="category-item">
+                <i class="fa-solid fa-water"></i>
+                <span>Amazing pools</span>
+            </div>
+            <div class="category-item">
+                <i class="fa-solid fa-mountain"></i>
+                <span>Countryside</span>
+            </div>
+            <div class="category-item">
+                <i class="fa-solid fa-hotel"></i>
+                <span>Mansions</span>
+            </div>
+            <div class="category-item">
+                <i class="fa-solid fa-snowflake"></i>
+                <span>Arctic</span>
+            </div>
+            <div class="category-item">
+                <i class="fa-solid fa-tree"></i>
+                <span>Treehouses</span>
+            </div>
+            <div class="category-item">
+                <i class="fa-solid fa-wheat-awn"></i>
+                <span>Farms</span>
+            </div>
+            <div class="category-item">
+                <i class="fa-solid fa-city"></i>
+                <span>Top cities</span>
+            </div>
+        </div>
+        <button class="filter-btn">
+            <i class="fa-solid fa-sliders"></i> Filters
+        </button>
+    </div>
+
+    <main>
+        <div class="listings-grid">
+            
+            <div class="listing-card">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80" alt="Property Image">
+                    <i class="fa-regular fa-heart wishlist-icon"></i>
+                </div>
+                <div class="card-details">
+                    <div class="card-header">
+                        <span>Malibu, California</span>
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.92</span>
+                    </div>
+                    <span class="sub">Stay with ocean views</span>
+                    <span class="sub">Jun 10 – 15</span>
+                    <div class="price-container">
+                        <span class="price">$450</span> night
+                    </div>
+                </div>
+            </div>
+
+            <div class="listing-card">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=800&q=80" alt="Property Image">
+                    <i class="fa-regular fa-heart wishlist-icon"></i>
+                </div>
+                <div class="card-details">
+                    <div class="card-header">
+                        <span>Aspen, Colorado</span>
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.85</span>
+                    </div>
+                    <span class="sub">Mountain views · Luxury Cabin</span>
+                    <span class="sub">Jul 2 – 7</span>
+                    <div class="price-container">
+                        <span class="price">$320</span> night
+                    </div>
+                </div>
+            </div>
+
+            <div class="listing-card">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=800&q=80" alt="Property Image">
+                    <i class="fa-regular fa-heart wishlist-icon"></i>
+                </div>
+                <div class="card-details">
+                    <div class="card-header">
+                        <span>Kyoto, Japan</span>
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.98</span>
+                    </div>
+                    <span class="sub">Traditional Machiya House</span>
+                    <span class="sub">Oct 12 – 17</span>
+                    <div class="price-container">
+                        <span class="price">$210</span> night
+                    </div>
+                </div>
+            </div>
+
+            <div class="listing-card">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" alt="Property Image">
+                    <i class="fa-regular fa-heart wishlist-icon"></i>
+                </div>
+                <div class="card-details">
+                    <div class="card-header">
+                        <span>Santorini, Greece</span>
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.91</span>
+                    </div>
+                    <span class="sub">Cliffside villa with pool</span>
+                    <span class="sub">Sep 4 – 9</span>
+                    <div class="price-container">
+                        <span class="price">$580</span> night
+                    </div>
+                </div>
+            </div>
+
+            <div class="listing-card">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Property Image">
+                    <i class="fa-regular fa-heart wishlist-icon"></i>
+                </div>
+                <div class="card-details">
+                    <div class="card-header">
+                        <span>Reykjavík, Iceland</span>
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.76</span>
+                    </div>
+                    <span class="sub">Glass cabin for Northern Lights</span>
+                    <span class="sub">Nov 20 – 25</span>
+                    <div class="price-container">
+                        <span class="price">$290</span> night
+                    </div>
+                </div>
+            </div>
+
+            <div class="listing-card">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1513584684374-8bab748fbf90?auto=format&fit=crop&w=800&q=80" alt="Property Image">
+                    <i class="fa-regular fa-heart wishlist-icon"></i>
+                </div>
+                <div class="card-details">
+                    <div class="card-header">
+                        <span>Bali, Indonesia</span>
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.88</span>
+                    </div>
+                    <span class="sub">Eco Bamboo Treehouse</span>
+                    <span class="sub">Aug 14 – 19</span>
+                    <div class="price-container">
+                        <span class="price">$150</span> night
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <div class="footer-column">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="Project.html">Help Center</a></li>
+                    <li><a href="#">AirCover</a></li>
+                    <li><a href="#">Anti-discrimination</a></li>
+                    <li><a href="#">Disability support</a></li>
+                    <li><a href="#">Cancellation options</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Hosting</h3>
+                <ul>
+                    <li><a href="#">Airbnb your home</a></li>
+                    <li><a href="#">AirCover for Hosts</a></li>
+                    <li><a href="#">Hosting resources</a></li>
+                    <li><a href="#">Community forum</a></li>
+                    <li><a href="#">Hosting responsibly</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Airbnb</h3>
+                <ul>
+                    <li><a href="#">Newsroom</a></li>
+                    <li><a href="#">New features</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Investors</a></li>
+                    <li><a href="#">Gift cards</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-legal">
+                <span>© 2026 Airbnb, Inc.</span>
+                <a href="#">· Privacy</a>
+                <a href="#">· Terms</a>
+                <a href="#">· Sitemap</a>
+            </div>
+            <div class="footer-settings">
+                <span><i class="fa-solid fa-globe"></i> English (US)</span>
+                <span>$ USD</span>
+            </div>
+        </div>
+    </footer>
+
+    <div class="mobile-nav">
+        <div class="mobile-nav-item active">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <span>Explore</span>
+        </div>
+        <div class="mobile-nav-item">
+            <i class="fa-regular fa-heart"></i>
+            <span>Wishlists</span>
+        </div>
+        <div class="mobile-nav-item">
+            <i class="fa-regular fa-user"></i>
+            <span>Log in</span>
+        </div>
+    </div>
+
+</body>
+</html>
